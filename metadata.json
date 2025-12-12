@@ -1,0 +1,5 @@
+{
+  "name": "Cricket Analytics Pro",
+  "description": "Expert IPL match analytics agent featuring deep player profiling, real-time win probability, predictive simulation, and synthetic commentary.",
+  "requestFramePermissions": []
+}
